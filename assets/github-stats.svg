@@ -6,7 +6,7 @@
   <line x1="34" y1="44" x2="416" y2="44" stroke="#1e293b" stroke-width="1" />
   
     <text x="34" y="74" fill="#94a3b8" font-size="14">⭐ Total Stars</text>
-    <text x="424" y="74" fill="#ffffff" font-size="14" font-weight="600" text-anchor="end">3</text>
+    <text x="424" y="74" fill="#ffffff" font-size="14" font-weight="600" text-anchor="end">4</text>
     <text x="34" y="104" fill="#94a3b8" font-size="14">📦 Public Repos</text>
     <text x="424" y="104" fill="#ffffff" font-size="14" font-weight="600" text-anchor="end">20</text>
     <text x="34" y="134" fill="#94a3b8" font-size="14">👥 Followers</text>
